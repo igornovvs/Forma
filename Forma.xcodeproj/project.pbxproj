@@ -1,0 +1,447 @@
+// !$*UTF8*$!
+{
+archiveVersion = 1;
+classes = {
+};
+objectVersion = 56;
+objects = {
+F3666C41341120B93AFA5CB3 = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Application.swift";
+sourceTree = "<group>";
+};
+A1C5A63FE05C72A7B7D4AF4D = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Editor.swift";
+sourceTree = "<group>";
+};
+B1BA0BF696522300CB27D629 = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Inspector.swift";
+sourceTree = "<group>";
+};
+5DC5DA70A4CEB93D60B0EA8B = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Workspace.swift";
+sourceTree = "<group>";
+};
+2879251F0B0B1EE487D63E90 = {
+isa = PBXGroup;
+children = (F3666C41341120B93AFA5CB3, A1C5A63FE05C72A7B7D4AF4D, B1BA0BF696522300CB27D629, 5DC5DA70A4CEB93D60B0EA8B, );
+path = Editor;
+sourceTree = "<group>";
+};
+41D14756F461535C4B19DB75 = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Widget.swift";
+sourceTree = "<group>";
+};
+C339A1B394729F7D5979988E = {
+isa = PBXGroup;
+children = (41D14756F461535C4B19DB75, );
+path = Widget;
+sourceTree = "<group>";
+};
+57F3E2E53CCE03541184496F = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Design.swift";
+sourceTree = "<group>";
+};
+4116EE27E03230A284A1C390 = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Library.swift";
+sourceTree = "<group>";
+};
+90D26AA145ADEB120D737488 = {
+isa = PBXFileReference;
+lastKnownFileType = "sourcecode.swift";
+path = "Artwork.swift";
+sourceTree = "<group>";
+};
+B128076308CFB6F577A2A108 = {
+isa = PBXGroup;
+children = (57F3E2E53CCE03541184496F, 4116EE27E03230A284A1C390, 90D26AA145ADEB120D737488, );
+path = Shared;
+sourceTree = "<group>";
+};
+F2E00F1B5EFB5ED1790B2435 = {
+isa = PBXFileReference;
+lastKnownFileType = "text.plist.xml";
+path = "Forma-Info.plist";
+sourceTree = "<group>";
+};
+BC9B0011C04AD26AADC7E812 = {
+isa = PBXFileReference;
+lastKnownFileType = "text.plist.entitlements";
+path = "Forma.entitlements";
+sourceTree = "<group>";
+};
+B7115155D8021724D4DD4372 = {
+isa = PBXFileReference;
+lastKnownFileType = "text.plist.xml";
+path = "FormaWidget-Info.plist";
+sourceTree = "<group>";
+};
+1F32085246FFCA60BBECEBBE = {
+isa = PBXFileReference;
+lastKnownFileType = "text.plist.entitlements";
+path = "FormaWidget.entitlements";
+sourceTree = "<group>";
+};
+FD758F2DB15CC4FBAE9874E2 = {
+isa = PBXGroup;
+children = (F2E00F1B5EFB5ED1790B2435, BC9B0011C04AD26AADC7E812, B7115155D8021724D4DD4372, 1F32085246FFCA60BBECEBBE, );
+path = Config;
+sourceTree = "<group>";
+};
+0E91A716FFA6729F9DCF3C7E = {
+isa = PBXFileReference;
+lastKnownFileType = "image.png";
+path = "Amalfi.png";
+sourceTree = "<group>";
+};
+795A02A63DC9C1E86758E98F = {
+isa = PBXFileReference;
+lastKnownFileType = "folder.assetcatalog";
+path = "Assets.xcassets";
+sourceTree = "<group>";
+};
+320B1163E7F390D3E22F7703 = {
+isa = PBXGroup;
+children = (0E91A716FFA6729F9DCF3C7E, 795A02A63DC9C1E86758E98F, );
+path = Resources;
+sourceTree = "<group>";
+};
+3D35493AE205B75011501338 = {
+isa = PBXFileReference;
+explicitFileType = "wrapper.application";
+includeInIndex = 0;
+path = "Forma.app";
+sourceTree = BUILT_PRODUCTS_DIR;
+};
+9C873FD78828440D7E5820F1 = {
+isa = PBXFileReference;
+explicitFileType = "wrapper.app-extension";
+includeInIndex = 0;
+path = "FormaWidget.appex";
+sourceTree = BUILT_PRODUCTS_DIR;
+};
+0A3E27B8CA818264D75C8D81 = {
+isa = PBXGroup;
+children = (3D35493AE205B75011501338, 9C873FD78828440D7E5820F1, );
+name = Products;
+sourceTree = "<group>";
+};
+4813494D137E1631BBA301D5 = {
+isa = PBXGroup;
+children = (2879251F0B0B1EE487D63E90, C339A1B394729F7D5979988E, B128076308CFB6F577A2A108, FD758F2DB15CC4FBAE9874E2, 320B1163E7F390D3E22F7703, 0A3E27B8CA818264D75C8D81, );
+sourceTree = "<group>";
+};
+73EBF6644258C120893E685D = {
+isa = XCBuildConfiguration;
+buildSettings = {
+SDKROOT = macosx;
+SUPPORTED_PLATFORMS = macosx;
+MACOSX_DEPLOYMENT_TARGET = "14.0";
+SWIFT_VERSION = "5.0";
+CLANG_ENABLE_MODULES = YES;
+ENABLE_HARDENED_RUNTIME = NO;
+SWIFT_STRICT_CONCURRENCY = minimal;
+MARKETING_VERSION = "2.1.0";
+CURRENT_PROJECT_VERSION = 9;
+CODE_SIGN_STYLE = Manual;
+CODE_SIGN_IDENTITY = "-";
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+SWIFT_EMIT_LOC_STRINGS = NO;
+ENABLE_APP_SANDBOX = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+DEBUG_INFORMATION_FORMAT = dwarf;
+ONLY_ACTIVE_ARCH = YES;
+};
+name = Debug;
+};
+0B0C687DF8B6B8DC790B519C = {
+isa = XCBuildConfiguration;
+buildSettings = {
+SDKROOT = macosx;
+SUPPORTED_PLATFORMS = macosx;
+MACOSX_DEPLOYMENT_TARGET = "14.0";
+SWIFT_VERSION = "5.0";
+CLANG_ENABLE_MODULES = YES;
+ENABLE_HARDENED_RUNTIME = NO;
+SWIFT_STRICT_CONCURRENCY = minimal;
+MARKETING_VERSION = "2.1.0";
+CURRENT_PROJECT_VERSION = 9;
+CODE_SIGN_STYLE = Manual;
+CODE_SIGN_IDENTITY = "-";
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+SWIFT_EMIT_LOC_STRINGS = NO;
+ENABLE_APP_SANDBOX = YES;
+SWIFT_OPTIMIZATION_LEVEL = "-O";
+DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+ONLY_ACTIVE_ARCH = NO;
+};
+name = Release;
+};
+400AA7302DF21104BDA22B59 = {
+isa = XCConfigurationList;
+buildConfigurations = (73EBF6644258C120893E685D, 0B0C687DF8B6B8DC790B519C, );
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+1241936D4DD3AAD68FE7BFBD = {
+isa = PBXContainerItemProxy;
+containerPortal = 985959785319747668373CC6;
+proxyType = 1;
+remoteGlobalIDString = CE167D4B8F5FFAFCA1975D23;
+remoteInfo = FormaWidget;
+};
+F26350DAFE3F19AABFD69AC4 = {
+isa = PBXTargetDependency;
+target = CE167D4B8F5FFAFCA1975D23;
+targetProxy = 1241936D4DD3AAD68FE7BFBD;
+};
+8A1EED22144C3F04485A69EE = {
+isa = PBXBuildFile;
+fileRef = 9C873FD78828440D7E5820F1;
+settings = {
+ATTRIBUTES = (RemoveHeadersOnCopy, );
+};
+};
+6F5A6034E770ACBFB3F797E6 = {
+isa = PBXCopyFilesBuildPhase;
+buildActionMask = 2147483647;
+dstPath = "";
+dstSubfolderSpec = 13;
+files = (8A1EED22144C3F04485A69EE, );
+name = "Embed App Extensions";
+runOnlyForDeploymentPostprocessing = 0;
+};
+5887A752ED6594C5409073E2 = {
+isa = PBXBuildFile;
+fileRef = 57F3E2E53CCE03541184496F;
+};
+F68D802BE28179044386748D = {
+isa = PBXBuildFile;
+fileRef = 4116EE27E03230A284A1C390;
+};
+F18D9B106C0B333E7D82AC61 = {
+isa = PBXBuildFile;
+fileRef = 90D26AA145ADEB120D737488;
+};
+BCC5A6A6047370C58B1E5DD5 = {
+isa = PBXBuildFile;
+fileRef = F3666C41341120B93AFA5CB3;
+};
+CB6F8AD4BA9228D281665671 = {
+isa = PBXBuildFile;
+fileRef = A1C5A63FE05C72A7B7D4AF4D;
+};
+39BA123BEF952E490EF81D98 = {
+isa = PBXBuildFile;
+fileRef = B1BA0BF696522300CB27D629;
+};
+2223B82B029F5B2EF8F6C505 = {
+isa = PBXBuildFile;
+fileRef = 5DC5DA70A4CEB93D60B0EA8B;
+};
+B0AE65DA71D88403B504B17D = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (5887A752ED6594C5409073E2, F68D802BE28179044386748D, F18D9B106C0B333E7D82AC61, BCC5A6A6047370C58B1E5DD5, CB6F8AD4BA9228D281665671, 39BA123BEF952E490EF81D98, 2223B82B029F5B2EF8F6C505, );
+runOnlyForDeploymentPostprocessing = 0;
+};
+4ECB8559E519AA0AF2B803F1 = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+6520F765C32DE16F28759645 = {
+isa = PBXBuildFile;
+fileRef = 0E91A716FFA6729F9DCF3C7E;
+};
+4E00DE89B7EADB8C17C0A3B7 = {
+isa = PBXBuildFile;
+fileRef = 795A02A63DC9C1E86758E98F;
+};
+111BE3F93DC67567EA26037B = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (6520F765C32DE16F28759645, 4E00DE89B7EADB8C17C0A3B7, );
+runOnlyForDeploymentPostprocessing = 0;
+};
+89CBDCAE4C9BB99A29431998 = {
+isa = XCBuildConfiguration;
+buildSettings = {
+PRODUCT_NAME = "$(TARGET_NAME)";
+PRODUCT_BUNDLE_IDENTIFIER = "local.forma.widgetstudio";
+INFOPLIST_FILE = "Config/Forma-Info.plist";
+CODE_SIGN_ENTITLEMENTS = "Config/Forma.entitlements";
+GENERATE_INFOPLIST_FILE = NO;
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", );
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) FORMA_EDITOR";
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ENABLE_USER_SELECTED_FILES = readwrite;
+ENABLE_FILE_ACCESS_PICTURES_FOLDER = readwrite;
+};
+name = Debug;
+};
+57F55D8AF96D34290EEE63E9 = {
+isa = XCBuildConfiguration;
+buildSettings = {
+PRODUCT_NAME = "$(TARGET_NAME)";
+PRODUCT_BUNDLE_IDENTIFIER = "local.forma.widgetstudio";
+INFOPLIST_FILE = "Config/Forma-Info.plist";
+CODE_SIGN_ENTITLEMENTS = "Config/Forma.entitlements";
+GENERATE_INFOPLIST_FILE = NO;
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", );
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) FORMA_EDITOR";
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ENABLE_USER_SELECTED_FILES = readwrite;
+ENABLE_FILE_ACCESS_PICTURES_FOLDER = readwrite;
+};
+name = Release;
+};
+C2E2C52F0462EB123A90F959 = {
+isa = XCConfigurationList;
+buildConfigurations = (89CBDCAE4C9BB99A29431998, 57F55D8AF96D34290EEE63E9, );
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+735C9686FC9378A13AAA1499 = {
+isa = PBXNativeTarget;
+buildConfigurationList = C2E2C52F0462EB123A90F959;
+buildPhases = (B0AE65DA71D88403B504B17D, 4ECB8559E519AA0AF2B803F1, 111BE3F93DC67567EA26037B, 6F5A6034E770ACBFB3F797E6, );
+buildRules = ();
+dependencies = (F26350DAFE3F19AABFD69AC4, );
+name = Forma;
+productName = Forma;
+productReference = 3D35493AE205B75011501338;
+productType = "com.apple.product-type.application";
+};
+C9E08820D5CEAD20D99903ED = {
+isa = PBXBuildFile;
+fileRef = 57F3E2E53CCE03541184496F;
+};
+776BFCF3DE75B2CB7782FDB1 = {
+isa = PBXBuildFile;
+fileRef = 4116EE27E03230A284A1C390;
+};
+B820D568814644A1B083F329 = {
+isa = PBXBuildFile;
+fileRef = 90D26AA145ADEB120D737488;
+};
+2564A93C9104760B9D26C201 = {
+isa = PBXBuildFile;
+fileRef = 41D14756F461535C4B19DB75;
+};
+CA2DC2F71575CEBB818634B3 = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (C9E08820D5CEAD20D99903ED, 776BFCF3DE75B2CB7782FDB1, B820D568814644A1B083F329, 2564A93C9104760B9D26C201, );
+runOnlyForDeploymentPostprocessing = 0;
+};
+B8FE2CEE9666B0B85E3F972B = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+337009CF78762B034B403D82 = {
+isa = PBXBuildFile;
+fileRef = 0E91A716FFA6729F9DCF3C7E;
+};
+ECD6AA602249506E72363EE9 = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = ();
+runOnlyForDeploymentPostprocessing = 0;
+};
+A63F2DB6226D5D011498F984 = {
+isa = XCBuildConfiguration;
+buildSettings = {
+PRODUCT_NAME = "$(TARGET_NAME)";
+PRODUCT_BUNDLE_IDENTIFIER = "local.forma.widgetstudio.widget";
+INFOPLIST_FILE = "Config/FormaWidget-Info.plist";
+CODE_SIGN_ENTITLEMENTS = "Config/FormaWidget.entitlements";
+GENERATE_INFOPLIST_FILE = NO;
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@executable_path/../../../../Frameworks", );
+SKIP_INSTALL = YES;
+APPLICATION_EXTENSION_API_ONLY = YES;
+OTHER_LDFLAGS = ("$(inherited)", "-Wl,-u,_main", );
+ENABLE_FILE_ACCESS_PICTURES_FOLDER = readonly;
+};
+name = Debug;
+};
+50F30215061714F2E20FBE41 = {
+isa = XCBuildConfiguration;
+buildSettings = {
+PRODUCT_NAME = "$(TARGET_NAME)";
+PRODUCT_BUNDLE_IDENTIFIER = "local.forma.widgetstudio.widget";
+INFOPLIST_FILE = "Config/FormaWidget-Info.plist";
+CODE_SIGN_ENTITLEMENTS = "Config/FormaWidget.entitlements";
+GENERATE_INFOPLIST_FILE = NO;
+LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/../Frameworks", "@executable_path/../../../../Frameworks", );
+SKIP_INSTALL = YES;
+APPLICATION_EXTENSION_API_ONLY = YES;
+OTHER_LDFLAGS = ("$(inherited)", "-Wl,-u,_main", );
+ENABLE_FILE_ACCESS_PICTURES_FOLDER = readonly;
+};
+name = Release;
+};
+0623152B822DF87F2278A749 = {
+isa = XCConfigurationList;
+buildConfigurations = (A63F2DB6226D5D011498F984, 50F30215061714F2E20FBE41, );
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+CE167D4B8F5FFAFCA1975D23 = {
+isa = PBXNativeTarget;
+buildConfigurationList = 0623152B822DF87F2278A749;
+buildPhases = (CA2DC2F71575CEBB818634B3, B8FE2CEE9666B0B85E3F972B, ECD6AA602249506E72363EE9, );
+buildRules = ();
+dependencies = ();
+name = FormaWidget;
+productName = FormaWidget;
+productReference = 9C873FD78828440D7E5820F1;
+productType = "com.apple.product-type.app-extension";
+};
+985959785319747668373CC6 = {
+isa = PBXProject;
+attributes = {
+BuildIndependentTargetsInParallel = YES;
+LastSwiftUpdateCheck = 1600;
+LastUpgradeCheck = 1600;
+TargetAttributes = {
+735C9686FC9378A13AAA1499 = {
+CreatedOnToolsVersion = "16.0";
+ProvisioningStyle = Manual;
+};
+CE167D4B8F5FFAFCA1975D23 = {
+CreatedOnToolsVersion = "16.0";
+ProvisioningStyle = Manual;
+};
+};
+};
+buildConfigurationList = 400AA7302DF21104BDA22B59;
+compatibilityVersion = "Xcode 14.0";
+developmentRegion = ru;
+hasScannedForEncodings = 0;
+knownRegions = (ru, Base, en, );
+mainGroup = 4813494D137E1631BBA301D5;
+productRefGroup = 0A3E27B8CA818264D75C8D81;
+projectDirPath = "";
+projectRoot = "";
+targets = (735C9686FC9378A13AAA1499, CE167D4B8F5FFAFCA1975D23, );
+};
+};
+rootObject = 985959785319747668373CC6;
+}
