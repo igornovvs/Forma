@@ -1,0 +1,42 @@
+name: Ошибка / Bug
+description: Сообщить о проблеме в Forma / Report a problem
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Публичное обращение. Не прикладывайте личные фото и пути. Please remove private content."
+  - type: input
+    id: version
+    attributes:
+      label: Версии Forma и macOS, процессор / Versions and chip
+      placeholder: "Forma 2.1.0, macOS 15.6, M2"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Где возникла проблема / Area
+      options:
+        - Установка / Installation
+        - Редактор / Editor
+        - Виджеты на столе / Desktop widgets
+        - Другое / Other
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как воспроизвести / Steps to reproduce
+      description: Укажите размер и номер виджета, если применимо. Include widget size and number where relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Ожидаемый и фактический результат / Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Отчёт без личных данных / Redacted diagnostics
+      description: Справка → Проверить виджеты… → Скопировать отчёт
+      render: text
